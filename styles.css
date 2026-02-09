@@ -1,0 +1,254 @@
+@font-face {
+    font-family: 'karla';
+    src: url(fonts/Karla-VariableFont_wght.ttf) format('truetype');
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'karla', sans-serif;
+    background-color: #d0e7e4;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 16px;
+    max-width: 650px;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-container h1 {
+    font-size: 32px;
+    color: #2b2d2f;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    color: #2b2d2f;
+    font-size: 16px;
+}
+
+.name-group {
+    display: flex;
+    gap: 13px;
+    margin-bottom: 20px;
+}
+
+.name-group>div {
+    flex: 1;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #86a9a5;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #0c7d69;
+}
+
+.email-field,
+.message-field {
+    margin-bottom: 20px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.query-field {
+    margin-bottom: 20px;
+}
+
+.query-field p {
+    margin-bottom: 12px;
+    color: #2b2d2f;
+    font-size: 16px;
+}
+
+.query-field>div {
+    display: flex;
+    gap: 16px;
+}
+
+/* Estilos para los labels que contienen los radio buttons */
+.query-field > div label {
+    display: flex;
+    align-items: center;
+    border: 2px solid #86a9a5;
+    border-radius: 8px;
+    padding: 12px 20px;
+    cursor: pointer;
+    flex: 1;
+}
+
+/* Espacio entre el radio button y el texto */
+.query-field input[type="radio"] {
+    margin-right: 10px;
+}
+
+/* Cuando el radio está seleccionado, cambia el estilo del label */
+.query-field label:has(input[type="radio"]:checked) {
+    background-color: #e0f4f1;
+    border-color: #0c7d69;
+}
+
+.checkbox-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.checkbox-field label {
+    display: inline;
+    margin-bottom: 0;
+}
+
+.checkbox-field input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.button-field button {
+    width: 100%;
+    padding: 14px;
+    background-color: #0c7d69;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background-color 0.3s;
+}
+
+.button-field button:hover {
+    background-color: #0a6b5a;
+}
+
+@media (max-width: 480px) {
+    
+    .contact-container {
+        padding: 24px;
+    }
+    
+    .contact-container h1 {
+        font-size: 28px;
+    }
+    
+    .name-group {
+        flex-direction: column;
+    }
+    
+    .query-field > div {
+        flex-direction: column;
+    }
+    
+}
+
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+    display: block;
+}
+
+input[type="text"].input-error,
+input[type="email"].input-error,
+textarea.input-error {
+    border: 2px solid red !important;
+}
+
+.success-message {
+    display: none;  /* Oculto por defecto */
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #2b4a3f;
+    color: white;
+    padding: 20px 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    min-width: 400px;
+    animation: slideDown 0.3s ease-out;
+}
+
+.success-message.show {
+    display: block;
+}
+
+.success-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.success-icon {
+    width: 24px;
+    height: 24px;
+    background-color: white;
+    color: #2b4a3f;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.success-content strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.success-content p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+
+

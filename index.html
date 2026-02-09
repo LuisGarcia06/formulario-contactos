@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <div class="contact-container">
+        <div class="success-message" id="successMessage">
+            <div class="success-content">
+                <span class="success-icon">✓</span>
+                <div>
+                    <strong>Message Sent!</strong>
+                    <p>Thanks for completing the form. We'll be in touch soon!</p>
+                </div>
+            </div>
+        </div>
+        <h1>Contact Us</h1>
+        <form action="process_contact.php" method="POST" novalidate>
+
+            <div class="name-group">
+                <div>
+                    <label for="first_name">First Name *</label>
+                    <input type="text" name="first_name" id="first_name" required>
+                    <span class="error-message"></span>
+                </div>
+
+                <div>
+                    <label for="last_name">Last Name *</label>
+                    <input type="text" name="last_name" id="last_name" required>
+                    <span class="error-message"></span>
+
+                </div>
+
+            </div>
+
+            <div class="email-field">
+
+                <label for="email">Email Address *</label>
+                <input type="email" name="email" id="email" required>
+                <span class="error-message"></span>
+
+            </div>
+
+            <div class="query-field">
+                <p>Query Type *</p>
+                <div>
+                    <label for="general">
+                        <input type="radio" name="query_type" id="general" value="general" required>
+                        General Enquiry
+                    </label>
+
+                    <label for="support">
+                        <input type="radio" name="query_type" id="support" value="support">
+                        Support Request
+                    </label>
+                </div>
+                <span class="error-message"></span>
+
+            </div>
+
+            <div class="message-field">
+
+                <label for="message">Message *</label>
+                <textarea name="message" id="message" rows="5" required></textarea>
+                <span class="error-message"></span>
+
+
+            </div>
+
+            <div class="checkbox-field">
+                <input type="checkbox" name="consent" id="consent" value="yes" required>
+                <label for="consent">I consent to being contacted by the team *</label>
+                <span class="error-message"></span>
+
+            </div>
+
+
+            <div class="button-field">
+                <button type="submit">Submit</button>
+
+            </div>
+
+
+
+
+        </form>
+    </div>
+    <script src="validacion.js"></script>
+
+</body>
+
+</html>
